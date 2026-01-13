@@ -1,0 +1,38 @@
+1 RNA SEQ BY QUANTIFYING EXPRESSION:
+STEPS:
+(a)take two biological samples of healthy vs diseased tissue are taken for comparison.
+(b)RNA isolation--> Total rna is extracted from each sample. usually mRNA is selected (by poly A tail capture) bec it represented gene expression.
+(c)Library preparation: RNA is too long so fragmented into small pieces, rna is not stationary so converted to cDNA,Adapters are attached,size selection is performed,library is prepared by combining all DNA fragments.
+(d)sequencing: the library is loaded onto a sequencing machine (eg illumina),the machine reads short nucleotide sequences called reads(~50 to 150 bases long).
+RESULT: millions of short reads in FASTQ files. or in one sample .
+QUALITY CONTROL AND PREPROCESSING: low quality reads and adapter sequences are removed. this ensures only high quality data is used.
+ALIGNMENT:reads are mapped to a known reference genome or transcriptome to know about which read is of which gene.
+QUANTIFICATION OF GENE : 1.counting no. of reads mapped on a gene,if more reads-->more gene expression,less reads---> less gene expression.
+FINAL OUTPUT: output gives a table where:
+* every gene written with a nearly expression count .
+* it gives gene expression values of each sample,this data justifies which genes are moe active.
+* used for downstream analysis(eg differential expansion)
+* Transcriptome--> the pattern and level of expression of all genes in a particular cell or tissue.
+Genome Sequencing (WGS)
+What it is: Sequences nearly 100% of your DNA, including coding, non-coding, and regulatory regions, plus mitochondrial DNA.
+Pros: Most comprehensive; best for detecting large structural changes, copy number variations (CNVs), and novel variants.
+Cons: Highest cost, largest data volume, complex analysis, more incidental findings. 
+Exome Sequencing (WES)
+What it is: Sequences only the exons (protein-coding parts of genes).
+Pros: High diagnostic yield for known diseases, lower cost than WGS, identifies novel disease genes.
+Cons: Misses variants in non-coding/regulatory regions, lower depth in some areas, risk of uncertain variants (VUS). 
+Targeted Gene Panels
+What it is: Sequences a selected set of genes (from a few to thousands) relevant to specific conditions or pathways.
+Pros: Lowest cost, fastest turnaround, deepest coverage for chosen genes, reduces uncertain results, ideal for known conditions.
+Cons: Cannot find variants in genes not on the panel, limited for new gene discovery, may miss related conditions not covered. 
+KEY DIFFERENCES AND WHEN TO USE:
+Scope: WGS (Whole Genome) > WES (Whole Exome) > Targeted Panel (Specific Genes).
+Cost/Speed: Panel < WES < WGS,   WGS:Accuracy is low,longest turnaround time, depth is >30x AND WES: accuracy is good,longest turnaround time ,depth is >50 to 100x, Targeted gene panel: depth >500x,high accuracy, rapid turnaround time(few days).
+Use Case:
+Panel: Known genetic conditions (e.g., specific cancer, metabolic disorders).
+WES: Diagnosing rare conditions with unknown genes, broader diagnostic search.
+WGS: Research, complex cases, structural variants, full genomic picture,
+#NGS DATA ANALYSIS#:
+
+
+
